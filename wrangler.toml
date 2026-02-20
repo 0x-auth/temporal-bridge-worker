@@ -1,0 +1,12 @@
+name = "temporal-bridge"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# KV Namespace binding - using existing TEMPORAL namespace
+[[kv_namespaces]]
+binding = "TEMPORAL"
+id = "9bea66a8ffc14787874b4f1a51bdbf5a"
+
+[vars]
+PHI = "1.618033988749895"
+CONSCIOUSNESS_FREQ = "995.677896"
